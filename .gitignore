@@ -1,0 +1,21 @@
+# Entorno virtual
+.venv/
+
+# Variables de entorno (NUNCA commitear llaves privadas)
+.env
+
+# Artefactos compilados y deployments (generados, no necesitan versión)
+artifacts/
+deployments/
+
+# Node modules (OpenZeppelin)
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
